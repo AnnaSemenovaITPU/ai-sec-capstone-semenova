@@ -1,0 +1,13 @@
+Metric,Experiment A,Experiment B
+Total observations,11055.0,11055.0
+Training observations,8844.0,8841.0
+Testing observations,2211.0,2214.0
+Training share (%),80.0,79.97
+Testing share (%),20.0,20.03
+Training phishing proportion (%),44.3,44.52
+Testing phishing proportion (%),44.32,43.45
+Shared unique feature vectors,1105.0,0.0
+Overlapping test observations,1428.0,0.0
+Unseen test observations,783.0,2214.0
+Feature-vector overlap rate (%),64.59,0.0
+Deleted observations,0.0,0.0

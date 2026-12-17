@@ -1,0 +1,9 @@
+{
+    "dataset_name": "UCI Phishing Websites",
+    "uci_dataset_id": 327,
+    "number_of_observations": 11055,
+    "number_of_features": 30,
+    "hash_algorithm": "SHA-256",
+    "hash_scope": "CSV representation of features and target",
+    "sha256": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40"
+}

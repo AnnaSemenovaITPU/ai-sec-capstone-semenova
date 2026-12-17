@@ -1,0 +1,20 @@
+{
+    "control_id": "DATA-02",
+    "control_name": "Feature-Vector Partition Integrity",
+    "experiment": "B",
+    "split_method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "selected_fold": 1,
+    "random_seed": 42,
+    "total_observations": 11055,
+    "training_observations": 8841,
+    "testing_observations": 2214,
+    "shared_unique_vectors": 0,
+    "overlapping_test_observations": 0,
+    "overlap_rate_percent": 0.0,
+    "control_status": "PASS",
+    "tests_total": 3,
+    "tests_passed": 3,
+    "overlap_reduction_percentage_points": 64.59,
+    "limitations": "The control verifies exact feature-vector overlap only and does not exclude other forms of data leakage."
+}

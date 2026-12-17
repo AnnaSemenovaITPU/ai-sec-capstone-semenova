@@ -1,0 +1,4 @@
+Test ID,Scenario,Expected,Actual,Test result
+DATA-01-T01,Original dataset,PASS,PASS,PASS
+DATA-01-T02,Modified dataset copy,FAIL,FAIL,PASS
+DATA-01-T03,Original dataset after test,PASS,PASS,PASS

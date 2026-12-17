@@ -1,0 +1,85 @@
+{
+    "model": "Random Forest",
+    "random_seed": 42,
+    "configuration": {
+        "n_estimators": 100,
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "class_weight": null,
+        "random_state": 42,
+        "n_jobs": -1
+    },
+    "experiment_a": {
+        "split_method": "Stratified random split",
+        "test_observations": 2211,
+        "feature_vector_overlap_percent": 64.58616010854816,
+        "metrics": {
+            "Accuracy": 0.9751243781094527,
+            "Precision": 0.9792746113989638,
+            "Recall": 0.9642857142857143,
+            "F1-score": 0.9717223650385605,
+            "ROC-AUC": 0.9963920986753758,
+            "Average Precision": 0.9961210463234514,
+            "True Negatives": 1211,
+            "False Positives": 20,
+            "False Negatives": 35,
+            "True Positives": 945
+        }
+    },
+    "experiment_b": {
+        "split_method": "Stratified group-aware split",
+        "test_observations": 2214,
+        "feature_vector_overlap_percent": 0.0,
+        "metrics": {
+            "Accuracy": 0.9525745257452575,
+            "Precision": 0.9394871794871795,
+            "Recall": 0.9521829521829522,
+            "F1-score": 0.945792462570986,
+            "ROC-AUC": 0.9927471554867722,
+            "Average Precision": 0.9914959718376917,
+            "True Negatives": 1193,
+            "False Positives": 59,
+            "False Negatives": 46,
+            "True Positives": 916
+        }
+    },
+    "within_model_analysis": {
+        "seen_observations": 1428,
+        "unseen_observations": 783,
+        "seen_metrics": {
+            "Accuracy": 0.9824929971988795,
+            "Precision": 0.9742574257425742,
+            "Recall": 0.9761904761904762,
+            "F1-score": 0.9752229930624381,
+            "ROC-AUC": 0.9967339208410637,
+            "Average Precision": 0.9956936805211752,
+            "True Negatives": 911,
+            "False Positives": 13,
+            "False Negatives": 12,
+            "True Positives": 492
+        },
+        "unseen_metrics": {
+            "Accuracy": 0.9616858237547893,
+            "Precision": 0.9847826086956522,
+            "Recall": 0.9516806722689075,
+            "F1-score": 0.967948717948718,
+            "ROC-AUC": 0.9948608107738209,
+            "Average Precision": 0.9968054471268231,
+            "True Negatives": 300,
+            "False Positives": 7,
+            "False Negatives": 23,
+            "True Positives": 453
+        }
+    },
+    "comparative_findings": {
+        "f1_reduction_percentage_points": 2.592990246757443,
+        "overlap_reduction_percentage_points": 64.58616010854816,
+        "seen_false_negative_rate_percent": 2.3809523809523836,
+        "unseen_false_negative_rate_percent": 4.831932773109249,
+        "causal_relationship_established": false
+    }
+}

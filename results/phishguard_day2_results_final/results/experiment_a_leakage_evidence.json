@@ -1,0 +1,16 @@
+{
+    "experiment": "A",
+    "split_method": "Stratified random split",
+    "random_seed": 42,
+    "training_observations": 8844,
+    "testing_observations": 2211,
+    "unique_training_vectors": 5087,
+    "unique_testing_vectors": 1803,
+    "shared_unique_vectors": 1105,
+    "overlapping_test_observations": 1428,
+    "unseen_test_observations": 783,
+    "overlap_rate_percent": 64.59,
+    "unseen_rate_percent": 35.41,
+    "risk_identified": "Potential evaluation bias",
+    "performance_inflation_confirmed": false
+}

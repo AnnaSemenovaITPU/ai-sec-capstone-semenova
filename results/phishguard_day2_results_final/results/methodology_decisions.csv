@@ -1,0 +1,17 @@
+Decision ID,Area,Finding,Decision,Rationale,Status
+MD-01,Missing values,No missing feature or target values,No imputation required,Avoid unnecessary data transformations,Implemented
+MD-02,Duplicate records,47.09% duplicate complete records,Retain records for the required baseline,Preserve the original dataset for comparison,Implemented
+MD-03,Data leakage,Repeated feature vectors,Compare random and group-aware splitting,Assess potential performance inflation,Implemented
+MD-04,Label consistency,64 feature vectors with conflicting labels,Retain conflicting observations,Avoid unsupported label correction or removal,Implemented
+MD-05,Class distribution,Class imbalance ratio of 1.26,No initial resampling,Preserve the observed class distribution,Implemented
+MD-06,Target encoding,Original labels are -1 and 1,Encode phishing as 1 and legitimate as 0,Treat phishing detection as the positive class,Implemented
+MD-07,Feature scaling,Encoded numerical features,Fit preprocessing on training data only,Prevent preprocessing-related data leakage,Implemented
+MD-08,Adversarial realism,22 binary and 8 ternary features,Evaluate feature-domain validity of attacks,Continuous perturbations may create invalid values,Planned
+MD-09,Dataset integrity,Dataset retrieved from an external repository,Implement SHA-256 fingerprint verification,Detect changes against the established reference,Implemented
+MD-10,Reproducibility,Experiments executed in Google Colab,Record software versions and random seed,Support experimental reproducibility,Implemented
+MD-11,Privacy evaluation,Public dataset with repeated observations,Evaluate record-level differential privacy,Avoid unsupported user-level privacy claims,Planned
+MD-12,Drift monitoring,No temporal information available,Use controlled synthetic drift scenarios,Evaluate monitoring without claiming real-world drift,Planned
+MD-13,Evaluation weighting,Repeated feature vectors have unequal frequencies.,Add group-weighted evaluation.,Assess sensitivity to observation frequency.,Implemented
+MD-14,Validation stability,Single holdout results may depend on partition selection.,Perform five-fold group-aware cross-validation.,Assess descriptive performance variability.,Implemented
+MD-15,Security enforcement,Detection alone does not prevent unsafe processing.,Implement and test fail-closed integrity gates.,Block protected operations following verification failure.,Implemented
+MD-16,Reproducibility,Regenerated artefacts may depend on software versions.,Persist and verify partition indices and fitted scalers.,Support consistent subsequent experiments.,Implemented
