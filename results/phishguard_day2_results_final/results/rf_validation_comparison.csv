@@ -1,4 +1,0 @@
-Validation strategy,F1-score (%)
-Conventional holdout,97.17223650385604
-Group-aware holdout,94.5792462570986
-Group-aware 5-fold CV mean,94.87716003082824

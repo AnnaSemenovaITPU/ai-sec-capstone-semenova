@@ -1,3 +1,0 @@
-Experiment,Training indices,Testing indices,Total observations,File,File size (bytes),Verification status
-experiment_a,8844,2211,11055,experiment_a_indices.npz,29087,PASS
-experiment_b,8841,2214,11055,experiment_b_indices.npz,17381,PASS

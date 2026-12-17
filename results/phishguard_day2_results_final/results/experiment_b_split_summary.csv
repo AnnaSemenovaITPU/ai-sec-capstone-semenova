@@ -1,4 +1,0 @@
-Dataset,Observations,Dataset share (%),Phishing,Legitimate,Phishing (%),Unique groups
-Full dataset,11055,100.0,4898,6157,44.31,5785
-Training set,8841,79.97,3936,4905,44.52,4634
-Testing set,2214,20.03,962,1252,43.45,1151

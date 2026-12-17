@@ -1,4 +1,0 @@
-Test ID,Scenario,Expected status,Actual status,Overlapping observations,Test result
-DATA-02-T01,Original group-aware partitions,PASS,PASS,0,PASS
-DATA-02-T02,Deliberate feature-vector overlap,FAIL,FAIL,1,PASS
-DATA-02-T03,Original partitions after negative test,PASS,PASS,0,PASS

@@ -1,5 +1,0 @@
-Dataset,Observations,Features,Mean,Standard deviation
-Experiment A - Training,8844,30,-1.742077678320312e-17,1.0
-Experiment A - Testing,2211,30,-0.0015031709986835816,1.0062453034307228
-Experiment B - Training,8841,30,-1.5136170331578503e-17,1.0
-Experiment B - Testing,2214,30,0.0028050748870243813,1.0023344844316124

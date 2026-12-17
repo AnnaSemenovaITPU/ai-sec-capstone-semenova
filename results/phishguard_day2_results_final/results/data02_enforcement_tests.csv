@@ -1,4 +1,0 @@
-Test ID,Scenario,Expected action,Actual action,Protected operation reached,Error message,Test result
-DATA-02-E01,Original group-aware partitions,ALLOW,ALLOW,True,,PASS
-DATA-02-E02,Deliberate feature-vector overlap,BLOCK,BLOCK,False,DATA-02: Feature-vector partition integrity failed.,PASS
-DATA-02-E03,Original partitions after negative test,ALLOW,ALLOW,True,,PASS

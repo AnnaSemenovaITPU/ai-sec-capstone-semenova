@@ -1,3 +1,0 @@
-Experiment,Model,Training observations,Features,Number of trees,Training time (seconds),Training status
-A,Random Forest,8844,30,100,1.1205,Completed
-B,Random Forest,8841,30,100,1.6611,Completed

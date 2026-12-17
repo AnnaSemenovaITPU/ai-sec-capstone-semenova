@@ -1,9 +1,0 @@
-Metric,Value
-Training observations,8844.0
-Testing observations,2211.0
-Unique training feature vectors,5087.0
-Unique testing feature vectors,1803.0
-Shared unique feature vectors,1105.0
-Test observations with previously seen vectors,1428.0
-Test observations with unseen vectors,783.0
-Test observation overlap rate (%),64.59

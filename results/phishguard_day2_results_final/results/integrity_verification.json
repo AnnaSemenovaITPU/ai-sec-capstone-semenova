@@ -1,8 +1,0 @@
-{
-    "control_id": "DATA-01",
-    "control_name": "Dataset fingerprint verification",
-    "algorithm": "SHA-256",
-    "expected_hash": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
-    "actual_hash": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
-    "status": "PASS"
-}
