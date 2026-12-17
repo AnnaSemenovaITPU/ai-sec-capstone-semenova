@@ -1,0 +1,12 @@
+Metric,Value
+Control ID,DATA-02
+Control name,Feature-Vector Partition Integrity
+Training observations,8841
+Testing observations,2214
+Unique training feature vectors,4634
+Unique testing feature vectors,1151
+Shared unique feature vectors,0
+Overlapping test observations,0
+Unseen test observations,2214
+Overlap rate (%),0.0
+Control status,PASS

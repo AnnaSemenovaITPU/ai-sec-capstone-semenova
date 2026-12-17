@@ -1,0 +1,16 @@
+{
+    "dataset_id": 327,
+    "dataset_sha256": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
+    "random_seed": 42,
+    "index_type": "Original dataset row index",
+    "experiment_a": {
+        "split_method": "Stratified random holdout",
+        "file": "experiment_a_indices.npz"
+    },
+    "experiment_b": {
+        "split_method": "StratifiedGroupKFold",
+        "n_splits": 5,
+        "selected_fold": 1,
+        "file": "experiment_b_indices.npz"
+    }
+}

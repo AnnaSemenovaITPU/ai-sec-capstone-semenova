@@ -1,0 +1,47 @@
+{
+    "project": "PhishGuard AI",
+    "notebook": "01_baseline.ipynb",
+    "dataset_sha256": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
+    "random_seed": 42,
+    "group_weighted_evaluation": {
+        "experiment_a": {
+            "original_f1": 0.9717223650385605,
+            "weighted_f1": 0.9713973582282253
+        },
+        "experiment_b": {
+            "original_f1": 0.945792462570986,
+            "weighted_f1": 0.9560876282164328
+        }
+    },
+    "group_aware_cross_validation": {
+        "number_of_folds": 5,
+        "mean_f1": 0.9487716003082823,
+        "standard_deviation_f1": 0.010449922578739845,
+        "minimum_f1": 0.9335918565196316,
+        "maximum_f1": 0.961093585699264,
+        "mean_false_negative_rate": 0.05404799148354391,
+        "partition_integrity_passed": 5,
+        "complete_test_coverage": true
+    },
+    "security_enforcement": {
+        "DATA-01": {
+            "tests_total": 3,
+            "tests_passed": 3
+        },
+        "DATA-02": {
+            "tests_total": 3,
+            "tests_passed": 3
+        }
+    },
+    "reproducibility": {
+        "partition_artefacts_verified": 2,
+        "scaler_artefacts_verified": 2
+    },
+    "limitations": [
+        "Cross-validation statistics are descriptive.",
+        "Causal relationships have not been established.",
+        "Notebook-level controls may be manually bypassed.",
+        "Serialized artefacts require trusted sources.",
+        "Evidence does not constitute formal certification."
+    ]
+}

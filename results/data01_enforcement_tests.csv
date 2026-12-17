@@ -1,0 +1,4 @@
+Test ID,Scenario,Expected action,Actual action,Protected operation reached,Error message,Test result
+DATA-01-E01,Original dataset,ALLOW,ALLOW,True,,PASS
+DATA-01-E02,Modified dataset copy,BLOCK,BLOCK,False,DATA-01: Dataset integrity verification failed.,PASS
+DATA-01-E03,Original dataset after negative test,ALLOW,ALLOW,True,,PASS
