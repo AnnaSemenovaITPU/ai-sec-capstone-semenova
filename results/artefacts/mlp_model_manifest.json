@@ -1,0 +1,140 @@
+{
+    "project": "PhishGuard AI",
+    "notebook": "01_baseline.ipynb",
+    "model_type": "Multilayer Perceptron",
+    "dataset": {
+        "name": "UCI Phishing Websites",
+        "uci_id": 327,
+        "sha256": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
+        "number_of_features": 30,
+        "number_of_observations": 11055
+    },
+    "architecture": {
+        "class_name": "PhishingMLP",
+        "layers": [
+            30,
+            64,
+            32,
+            2
+        ],
+        "hidden_activation": "ReLU",
+        "output": "Raw logits",
+        "trainable_parameters": 4130
+    },
+    "training_configuration": {
+        "input_dim": 30,
+        "hidden_dim_1": 64,
+        "hidden_dim_2": 32,
+        "output_dim": 2,
+        "activation": "ReLU",
+        "loss_function": "CrossEntropyLoss",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 50,
+        "random_state": 42,
+        "device": "cpu"
+    },
+    "feature_order": [
+        "having_ip_address",
+        "url_length",
+        "shortining_service",
+        "having_at_symbol",
+        "double_slash_redirecting",
+        "prefix_suffix",
+        "having_sub_domain",
+        "sslfinal_state",
+        "domain_registration_length",
+        "favicon",
+        "port",
+        "https_token",
+        "request_url",
+        "url_of_anchor",
+        "links_in_tags",
+        "sfh",
+        "submitting_to_email",
+        "abnormal_url",
+        "redirect",
+        "on_mouseover",
+        "rightclick",
+        "popupwindow",
+        "iframe",
+        "age_of_domain",
+        "dnsrecord",
+        "web_traffic",
+        "page_rank",
+        "google_index",
+        "links_pointing_to_page",
+        "statistical_report"
+    ],
+    "class_encoding": {
+        "0": "Legitimate",
+        "1": "Phishing"
+    },
+    "preprocessing": {
+        "method": "StandardScaler",
+        "fitting_policy": "Training data only",
+        "input_dtype": "float32",
+        "target_dtype": "int64"
+    },
+    "software_environment": {
+        "Python": "3.13.18",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cpu",
+        "ucimlrepo": "0.0.7",
+        "matplotlib": "3.10.0"
+    },
+    "experiments": {
+        "experiment_a": {
+            "partition_method": "Stratified random holdout",
+            "artefacts": {
+                "model_weights": {
+                    "file": "experiment_a_mlp_state_dict.pt",
+                    "size_bytes": 19973,
+                    "sha256": "df49fcdef59b7b7441bdd2ccdd59ee34202fa157da1048c729720ef65780febd"
+                },
+                "fitted_scaler": {
+                    "file": "experiment_a_scaler.joblib",
+                    "size_bytes": 2071,
+                    "sha256": "7cedceda0c1fd9c25e543a1aa2ee3d1871e752f878bb017e0410065f3710d654"
+                },
+                "partition_indices": {
+                    "file": "experiment_a_indices.npz",
+                    "size_bytes": 29087,
+                    "sha256": "3418e506235249d0d6ed660d3507586bc7fb530c60b884e21e70fea28eda85ed"
+                }
+            },
+            "model_restoration_status": "PASS"
+        },
+        "experiment_b": {
+            "partition_method": "StratifiedGroupKFold holdout",
+            "artefacts": {
+                "model_weights": {
+                    "file": "experiment_b_mlp_state_dict.pt",
+                    "size_bytes": 19973,
+                    "sha256": "f295b3b9db18b700c8eaafde9f59bfaa3fe5e73eee44f9808abb795ea3cb1d5a"
+                },
+                "fitted_scaler": {
+                    "file": "experiment_b_scaler.joblib",
+                    "size_bytes": 2071,
+                    "sha256": "8e8bd395b0fe510a3952b8603b895c006be1f544372b6e7f3bc73de1f4577dd1"
+                },
+                "partition_indices": {
+                    "file": "experiment_b_indices.npz",
+                    "size_bytes": 17381,
+                    "sha256": "c1a4e41d0b6007b0448a68e1685be9942739dfd5c29ce023ca599f86d367e092"
+                }
+            },
+            "model_restoration_status": "PASS"
+        }
+    },
+    "security_notes": [
+        "Model parameters are stored as PyTorch state dictionaries.",
+        "Model weights should be loaded using weights_only=True.",
+        "Serialized artefacts must originate from trusted sources.",
+        "SHA-256 fingerprints must be verified before artefact reuse.",
+        "Fingerprints do not independently establish artefact authenticity."
+    ]
+}

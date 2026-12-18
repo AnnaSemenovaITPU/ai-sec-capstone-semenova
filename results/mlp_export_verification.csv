@@ -1,0 +1,3 @@
+Experiment,Artefact,File size (bytes),Parameters match,Predictions match,Probabilities match,Maximum probability difference,SHA-256,Verification
+experiment_a,experiment_a_mlp_state_dict.pt,19973,True,True,True,0.0,df49fcdef59b7b7441bdd2ccdd59ee34202fa157da1048c729720ef65780febd,PASS
+experiment_b,experiment_b_mlp_state_dict.pt,19973,True,True,True,0.0,f295b3b9db18b700c8eaafde9f59bfaa3fe5e73eee44f9808abb795ea3cb1d5a,PASS

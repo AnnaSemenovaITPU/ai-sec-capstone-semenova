@@ -1,0 +1,103 @@
+{
+    "project": "PhishGuard AI",
+    "notebook": "01_baseline.ipynb",
+    "evaluation_stage": "Clean baseline",
+    "dataset_sha256": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
+    "random_seed": 42,
+    "model_configuration": {
+        "input_dim": 30,
+        "hidden_dim_1": 64,
+        "hidden_dim_2": 32,
+        "output_dim": 2,
+        "activation": "ReLU",
+        "loss_function": "CrossEntropyLoss",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 128,
+        "epochs": 50,
+        "random_state": 42,
+        "device": "cpu"
+    },
+    "trainable_parameters": 4130,
+    "tensor_preparation": {
+        "partitions_verified": 4,
+        "partitions_passed": 4
+    },
+    "experiments": {
+        "experiment_a": {
+            "partition_strategy": "Conventional stratified split",
+            "training_observations": 8844,
+            "testing_observations": 2211,
+            "test_feature_vector_overlap_percent": 64.58616010854816,
+            "training_time_seconds": 8.336645702999704,
+            "final_training_loss": 0.046380985981465894,
+            "final_training_accuracy": 0.9805517865219358,
+            "classification_metrics": {
+                "Accuracy": 0.9724106739032112,
+                "Precision": 0.9761658031088083,
+                "Recall": 0.9612244897959183,
+                "F1-score": 0.9686375321336761,
+                "ROC-AUC": 0.996279779174058,
+                "Average Precision": 0.9959369216320474,
+                "True Negatives": 1208,
+                "False Positives": 23,
+                "False Negatives": 38,
+                "True Positives": 942
+            },
+            "false_negative_rate": 0.038775510204081653,
+            "dataset_integrity_control": "PASS",
+            "partition_integrity_control": "NOT APPLICABLE"
+        },
+        "experiment_b": {
+            "partition_strategy": "Group-aware split",
+            "training_observations": 8841,
+            "testing_observations": 2214,
+            "test_feature_vector_overlap_percent": 0.0,
+            "training_time_seconds": 8.435592151000492,
+            "final_training_loss": 0.04053324558658255,
+            "final_training_accuracy": 0.9821287184707612,
+            "classification_metrics": {
+                "Accuracy": 0.9584462511291779,
+                "Precision": 0.9569327731092437,
+                "Recall": 0.946985446985447,
+                "F1-score": 0.9519331243469175,
+                "ROC-AUC": 0.9915162766600467,
+                "Average Precision": 0.9902664294065567,
+                "True Negatives": 1211,
+                "False Positives": 41,
+                "False Negatives": 51,
+                "True Positives": 911
+            },
+            "false_negative_rate": 0.053014553014553045,
+            "dataset_integrity_control": "PASS",
+            "partition_integrity_control": "PASS"
+        }
+    },
+    "partition_sensitivity": {
+        "random_forest_f1_change_pp": -2.592990246757443,
+        "mlp_f1_change_pp": -1.6704407786758635,
+        "causal_relationship_established": false,
+        "statistical_superiority_established": false
+    },
+    "model_restoration": {
+        "models_verified": 2,
+        "models_passed": 2,
+        "maximum_probability_difference": 0.0,
+        "manifest": "artefacts/mlp_model_manifest.json"
+    },
+    "assessment_status": {
+        "clean_baseline": "COMPLETED",
+        "adversarial_robustness": "NOT TESTED",
+        "adversarial_training": "NOT TESTED",
+        "differential_privacy": "NOT TESTED",
+        "data_drift": "NOT TESTED"
+    },
+    "limitations": [
+        "No hyperparameter optimisation was performed.",
+        "Experimental partitions differ in composition.",
+        "MLP evaluation uses a single holdout per experiment.",
+        "Classification performance does not establish adversarial robustness.",
+        "Model restoration was verified in the current software environment.",
+        "Artefact fingerprints require a trusted reference manifest."
+    ]
+}

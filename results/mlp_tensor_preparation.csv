@@ -1,0 +1,5 @@
+Partition,Observations,Features,Feature dtype,Target dtype,Phishing observations,Batch size,Number of batches,Verification
+A — Training,8844,30,torch.float32,torch.int64,3918,128,70,PASS
+A — Testing,2211,30,torch.float32,torch.int64,980,128,18,PASS
+B — Training,8841,30,torch.float32,torch.int64,3936,128,70,PASS
+B — Testing,2214,30,torch.float32,torch.int64,962,128,18,PASS

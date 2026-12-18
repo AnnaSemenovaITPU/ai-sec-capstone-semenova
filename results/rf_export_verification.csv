@@ -1,0 +1,3 @@
+Experiment,Artefact,File size (bytes),Predictions match,Probabilities match,Maximum probability difference,SHA-256,Verification
+experiment_a,experiment_a_random_forest.joblib,1980334,True,True,2.220446049250313e-16,53211a002749322cce5ac92f2c4ddb6cf03b1b9d96bd5477d69ff11187e6d254,PASS
+experiment_b,experiment_b_random_forest.joblib,1874326,True,True,2.220446049250313e-16,c7c71d0071b24cac0775c1e43a690f69298bc4b5ab62416e88c6ab6d61524171,PASS
