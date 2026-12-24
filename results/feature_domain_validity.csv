@@ -1,0 +1,13 @@
+Experiment,Attack,Epsilon,Valid feature share (%),Fully valid samples (%)
+experiment_a,FGSM,0.05,0.24,0.0
+experiment_a,PGD,0.05,0.25,0.0
+experiment_a,FGSM,0.1,0.24,0.0
+experiment_a,PGD,0.1,5.93,0.0
+experiment_a,FGSM,0.2,0.24,0.0
+experiment_a,PGD,0.2,4.16,0.0
+experiment_b,FGSM,0.05,0.32,0.0
+experiment_b,PGD,0.05,0.31,0.0
+experiment_b,FGSM,0.1,0.32,0.0
+experiment_b,PGD,0.1,5.93,0.0
+experiment_b,FGSM,0.2,0.32,0.0
+experiment_b,PGD,0.2,4.32,0.0
