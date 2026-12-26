@@ -1,0 +1,104 @@
+{
+    "dataset_id": 327,
+    "dataset_sha256": "a13fc4835e437bb39e5ddce9ae022af18f67f504332e3383b224c599dd721c40",
+    "feature_order": [
+        "having_ip_address",
+        "url_length",
+        "shortining_service",
+        "having_at_symbol",
+        "double_slash_redirecting",
+        "prefix_suffix",
+        "having_sub_domain",
+        "sslfinal_state",
+        "domain_registration_length",
+        "favicon",
+        "port",
+        "https_token",
+        "request_url",
+        "url_of_anchor",
+        "links_in_tags",
+        "sfh",
+        "submitting_to_email",
+        "abnormal_url",
+        "redirect",
+        "on_mouseover",
+        "rightclick",
+        "popupwindow",
+        "iframe",
+        "age_of_domain",
+        "dnsrecord",
+        "web_traffic",
+        "page_rank",
+        "google_index",
+        "links_pointing_to_page",
+        "statistical_report"
+    ],
+    "preprocessing": "Original numerical features",
+    "architecture": [
+        30,
+        64,
+        32,
+        2
+    ],
+    "privacy_config": {
+        "target_epsilons": [
+            2.0,
+            8.0
+        ],
+        "delta": 1e-05,
+        "max_grad_norm": 1.0,
+        "epochs": 30,
+        "batch_size": 128,
+        "learning_rate": 0.05,
+        "optimizer": "SGD",
+        "accountant": "RDP",
+        "secure_mode": false
+    },
+    "privacy_scope": "Record-level, individual training run",
+    "models": [
+        {
+            "experiment": "experiment_a",
+            "file": "experiment_a_dp_eps_2.pt",
+            "target_epsilon": 2.0,
+            "actual_epsilon": 1.991918625035158,
+            "delta": 1e-05,
+            "noise_multiplier": 1.611328125,
+            "partition_sha256": "3418e506235249d0d6ed660d3507586bc7fb530c60b884e21e70fea28eda85ed",
+            "sha256": "1d2ed5dd11ebf09f79b835bc21d00e27a5c451e83559991ee0dde4089085e369",
+            "restoration_verification": "PASS"
+        },
+        {
+            "experiment": "experiment_a",
+            "file": "experiment_a_dp_eps_8.pt",
+            "target_epsilon": 8.0,
+            "actual_epsilon": 7.998421770595191,
+            "delta": 1e-05,
+            "noise_multiplier": 0.76751708984375,
+            "partition_sha256": "3418e506235249d0d6ed660d3507586bc7fb530c60b884e21e70fea28eda85ed",
+            "sha256": "0a9f3a08a602ee575023ed9eea395ef5da7bada166221f6d1283a3bdd008e77d",
+            "restoration_verification": "PASS"
+        },
+        {
+            "experiment": "experiment_b",
+            "file": "experiment_b_dp_eps_2.pt",
+            "target_epsilon": 2.0,
+            "actual_epsilon": 1.991918625035158,
+            "delta": 1e-05,
+            "noise_multiplier": 1.611328125,
+            "partition_sha256": "c1a4e41d0b6007b0448a68e1685be9942739dfd5c29ce023ca599f86d367e092",
+            "sha256": "a5a95637ec8e64a97aaffa9dc4ac2d69a640ae62bc42614b51d20d063eb179ee",
+            "restoration_verification": "PASS"
+        },
+        {
+            "experiment": "experiment_b",
+            "file": "experiment_b_dp_eps_8.pt",
+            "target_epsilon": 8.0,
+            "actual_epsilon": 7.998421770595191,
+            "delta": 1e-05,
+            "noise_multiplier": 0.76751708984375,
+            "partition_sha256": "c1a4e41d0b6007b0448a68e1685be9942739dfd5c29ce023ca599f86d367e092",
+            "sha256": "e85a0f0ba2da4ed1c91bc28b8fd87405584c6f238843274fc169187c28744dbe",
+            "restoration_verification": "PASS"
+        }
+    ]
+}
