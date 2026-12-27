@@ -1,0 +1,7 @@
+Experiment,Scenario,Drift detected,No significant drift,Not assessed
+experiment_a,Control,0,29,1
+experiment_a,High prevalence,8,21,1
+experiment_a,Low prevalence,4,25,1
+experiment_b,Control,0,30,0
+experiment_b,High prevalence,5,25,0
+experiment_b,Low prevalence,3,26,1

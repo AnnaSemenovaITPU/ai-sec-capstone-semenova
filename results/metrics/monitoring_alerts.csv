@@ -1,0 +1,7 @@
+Experiment,Scenario,Drifted features,F1 decrease (pp),FNR increase (pp),Drift alert,F1 alert,FNR alert,Review priority
+experiment_a,Control,0,-1.3392438315039072,-1.5407243978672542,False,False,False,Low
+experiment_a,Low prevalence,4,-0.641674074528197,-2.6938775510204067,True,False,False,Medium
+experiment_a,High prevalence,8,-1.2998323759074708,-1.2653061224489832,True,False,False,Medium
+experiment_b,Control,0,1.8049567000080202,3.4231679392969787,False,False,True,High
+experiment_b,Low prevalence,3,5.85114586224978,5.049896049896052,True,True,True,High
+experiment_b,High prevalence,5,0.3619204691222251,3.192753192753195,True,False,True,High

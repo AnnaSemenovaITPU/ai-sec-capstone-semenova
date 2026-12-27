@@ -1,0 +1,9 @@
+Experiment,Scenario,Observations,Phishing,Legitimate,Phishing prevalence (%)
+experiment_a,Reference,1105,490,615,44.34389140271493
+experiment_a,Control,500,222,278,44.4
+experiment_a,Low prevalence,500,100,400,20.0
+experiment_a,High prevalence,500,350,150,70.0
+experiment_b,Reference,1107,481,626,43.450767841011746
+experiment_b,Control,500,217,283,43.4
+experiment_b,Low prevalence,500,100,400,20.0
+experiment_b,High prevalence,500,350,150,70.0

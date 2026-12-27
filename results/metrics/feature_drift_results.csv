@@ -1,0 +1,181 @@
+Experiment,Scenario,Feature,Chi-square,P-value,Cramer's V,Status
+experiment_a,Control,having_ip_address,0.00047246516323534704,0.9826583362842488,0.0005425595066121038,No significant drift
+experiment_a,Control,url_length,1.4842247149375163,,,Not assessed
+experiment_a,Control,shortining_service,2.1899060215802293,0.13891779127379986,0.03693815679992497,No significant drift
+experiment_a,Control,having_at_symbol,0.01110873017455041,0.9160600339720302,0.0026308415405641382,No significant drift
+experiment_a,Control,double_slash_redirecting,1.3439001783808517,0.24634733330161218,0.02893649915616713,No significant drift
+experiment_a,Control,prefix_suffix,2.5488924377699504,0.11037160342033714,0.039850909359808936,No significant drift
+experiment_a,Control,having_sub_domain,0.08083551138314378,0.9603881477224406,0.007096816511654334,No significant drift
+experiment_a,Control,sslfinal_state,0.12298518585299532,0.940359911028612,0.008753644042372173,No significant drift
+experiment_a,Control,domain_registration_length,2.0298225335822324,0.1542386166796667,0.035562437160736884,No significant drift
+experiment_a,Control,favicon,2.524645297991715,0.11207998062639764,0.039660909276079764,No significant drift
+experiment_a,Control,port,0.5748752144063555,0.44832811354722435,0.018925583311485337,No significant drift
+experiment_a,Control,https_token,1.611578235405569,0.20427009268982144,0.03168751471854077,No significant drift
+experiment_a,Control,request_url,4.156828048227382,0.04146699025195085,0.05089129608869432,No significant drift
+experiment_a,Control,url_of_anchor,1.3942414876884173,0.4980171604360677,0.029473484442191816,No significant drift
+experiment_a,Control,links_in_tags,1.9889888548681993,0.3699104138338801,0.035202917385370854,No significant drift
+experiment_a,Control,sfh,0.2538570155030017,0.8807966404785708,0.01257642098529538,No significant drift
+experiment_a,Control,submitting_to_email,0.4040723101872714,0.524993604895469,0.015866897891989185,No significant drift
+experiment_a,Control,abnormal_url,0.9067027490642882,0.3409907926858969,0.0237681263711026,No significant drift
+experiment_a,Control,redirect,0.9648469428235139,0.3259687077075095,0.024518375623034664,No significant drift
+experiment_a,Control,on_mouseover,0.5074943962553199,0.47622552903913573,0.01778189769167884,No significant drift
+experiment_a,Control,rightclick,0.334982146805101,0.562740042288083,0.01444685495002644,No significant drift
+experiment_a,Control,popupwindow,1.6029098604216407,0.20549132810481738,0.03160217923419099,No significant drift
+experiment_a,Control,iframe,0.45210505128718353,0.5013369905771383,0.01678348563946367,No significant drift
+experiment_a,Control,age_of_domain,0.25418552036198994,0.614143222097877,0.012584555642690816,No significant drift
+experiment_a,Control,dnsrecord,2.335191180598141,0.12647946151807302,0.03814377768488077,No significant drift
+experiment_a,Control,web_traffic,0.026038777900825733,0.9870649966804771,0.004027845284133097,No significant drift
+experiment_a,Control,page_rank,0.8038531512261453,0.36994383181519763,0.022379523785731076,No significant drift
+experiment_a,Control,google_index,0.01724388575224372,0.8955253536054716,0.0032777818797537755,No significant drift
+experiment_a,Control,links_pointing_to_page,0.06792527686749267,0.9666076179374365,0.006505462687407714,No significant drift
+experiment_a,Control,statistical_report,0.4050251461673982,0.5245054066059096,0.015885594606187974,No significant drift
+experiment_a,Low prevalence,having_ip_address,3.9171221239857776,0.04779663520986229,0.04940217132959204,No significant drift
+experiment_a,Low prevalence,url_length,1.5752967532236493,,,Not assessed
+experiment_a,Low prevalence,shortining_service,4.0239720593669,0.044857948418288496,0.05007142598868266,No significant drift
+experiment_a,Low prevalence,having_at_symbol,5.600822607827836,0.01795204652619026,0.059072913432895495,No significant drift
+experiment_a,Low prevalence,double_slash_redirecting,1.1058012803136121,0.29299648155740254,0.026248290617105097,No significant drift
+experiment_a,Low prevalence,prefix_suffix,8.912540372712382,0.0028321900803101752,0.0745183511351101,No significant drift
+experiment_a,Low prevalence,having_sub_domain,10.574253174042198,0.005056268152659619,0.08116846514876162,No significant drift
+experiment_a,Low prevalence,sslfinal_state,54.554963428404136,1.4240990978090597e-12,0.18436548326507984,Drift detected
+experiment_a,Low prevalence,domain_registration_length,1.8857655089939676,0.16968030436939563,0.03427727791562003,No significant drift
+experiment_a,Low prevalence,favicon,2.221501551855358,0.1361006344459649,0.03720367073852772,No significant drift
+experiment_a,Low prevalence,port,1.1826722666542722,0.27681264590883237,0.02714530264814448,No significant drift
+experiment_a,Low prevalence,https_token,2.4459254449656127,0.11783037404938003,0.039037688036127206,No significant drift
+experiment_a,Low prevalence,request_url,1.3558245212265023,0.24426244137097833,0.02906459152499747,No significant drift
+experiment_a,Low prevalence,url_of_anchor,48.76424138315814,2.576199707280793e-11,0.17430635361806238,Drift detected
+experiment_a,Low prevalence,links_in_tags,15.15984433111033,0.0005106009638103507,0.09718737508586804,Drift detected
+experiment_a,Low prevalence,sfh,2.6421101407541947,0.26685360405376196,0.040573076572106015,No significant drift
+experiment_a,Low prevalence,submitting_to_email,3.2225518400757815,0.07263032256771346,0.04480870965678889,No significant drift
+experiment_a,Low prevalence,abnormal_url,1.3326129235822581,0.24834090744021253,0.028814725851688212,No significant drift
+experiment_a,Low prevalence,redirect,0.2878922913997529,0.5915743760795613,0.013392988619957118,No significant drift
+experiment_a,Low prevalence,on_mouseover,0.3510090455340017,0.5535424889400562,0.014788415217046645,No significant drift
+experiment_a,Low prevalence,rightclick,0.8641265462981819,0.352586477648261,0.0232033747988292,No significant drift
+experiment_a,Low prevalence,popupwindow,0.9606243786659203,0.3270296161615359,0.02446466558318643,No significant drift
+experiment_a,Low prevalence,iframe,0.2964158161131849,0.5861381561687192,0.013589803216838326,No significant drift
+experiment_a,Low prevalence,age_of_domain,0.699128996777194,0.4030765187937412,0.020870898172225018,No significant drift
+experiment_a,Low prevalence,dnsrecord,4.709656426029638,0.029993645380335426,0.054169782854219514,No significant drift
+experiment_a,Low prevalence,web_traffic,19.57920661900671,5.603111987628647e-05,0.1104485519536794,Drift detected
+experiment_a,Low prevalence,page_rank,0.017665171690587955,0.8942642500140402,0.0033175800671459248,No significant drift
+experiment_a,Low prevalence,google_index,3.9391522710939615,0.047174544486977714,0.049540897049128764,No significant drift
+experiment_a,Low prevalence,links_pointing_to_page,1.1808909626043542,0.5540803972898244,0.02712485224105905,No significant drift
+experiment_a,Low prevalence,statistical_report,0.09698734552860873,0.7554753360587286,0.007773561131540668,No significant drift
+experiment_a,High prevalence,having_ip_address,0.8170407207642778,0.36604681264679806,0.02256235003507988,No significant drift
+experiment_a,High prevalence,url_length,2.7092894251445863,,,Not assessed
+experiment_a,High prevalence,shortining_service,0.25660186434799076,0.6124643904231915,0.01264422994870122,No significant drift
+experiment_a,High prevalence,having_at_symbol,0.09828857032328103,0.7538931636232278,0.007825534143117466,No significant drift
+experiment_a,High prevalence,double_slash_redirecting,0.15698550428920977,0.691947191629476,0.009889908141445835,No significant drift
+experiment_a,High prevalence,prefix_suffix,15.943439712912543,6.526357221582553e-05,0.09966748365321974,Drift detected
+experiment_a,High prevalence,having_sub_domain,13.034237350884414,0.0014779213444315778,0.09011670298182395,Drift detected
+experiment_a,High prevalence,sslfinal_state,51.43434852594,6.779116969330499e-12,0.17901486829065763,Drift detected
+experiment_a,High prevalence,domain_registration_length,5.949393665158372,0.014722349198629149,0.06088339125177524,No significant drift
+experiment_a,High prevalence,favicon,1.675447001137154,0.19553053912443,0.0323093208307837,No significant drift
+experiment_a,High prevalence,port,0.04739834104226344,0.8276538244954681,0.005434305536298671,No significant drift
+experiment_a,High prevalence,https_token,0.7615624811754742,0.3828399900906557,0.021782877627662706,No significant drift
+experiment_a,High prevalence,request_url,22.37308634700527,2.2449805313383934e-06,0.1180661579864676,Drift detected
+experiment_a,High prevalence,url_of_anchor,50.02538957649536,1.3712753712112532e-11,0.1765459346058521,Drift detected
+experiment_a,High prevalence,links_in_tags,1.733388068883035,0.420338880611419,0.03286324034970175,No significant drift
+experiment_a,High prevalence,sfh,14.142060958331186,0.0008493574129326791,0.09386827437180083,Drift detected
+experiment_a,High prevalence,submitting_to_email,0.4040723101872714,0.524993604895469,0.015866897891989185,No significant drift
+experiment_a,High prevalence,abnormal_url,0.0006531844532000956,0.9796103061871836,0.0006379408332022071,No significant drift
+experiment_a,High prevalence,redirect,0.02158022270185777,0.8832093058523294,0.0036668271872417417,No significant drift
+experiment_a,High prevalence,on_mouseover,0.01407027260125822,0.905577861570644,0.002960831806301671,No significant drift
+experiment_a,High prevalence,rightclick,1.2134954904879298,0.27064095224179896,0.027496762658362147,No significant drift
+experiment_a,High prevalence,popupwindow,1.1560387401260617,0.282288588367843,0.02683790897842071,No significant drift
+experiment_a,High prevalence,iframe,0.8659612203546998,0.352075845522115,0.02322799391156232,No significant drift
+experiment_a,High prevalence,age_of_domain,3.9563988546409106,0.04669349403151417,0.04964922975588435,No significant drift
+experiment_a,High prevalence,dnsrecord,11.27905544957194,0.0007838642885517233,0.08382988058107901,Drift detected
+experiment_a,High prevalence,web_traffic,20.101163304312273,4.316063728015451e-05,0.11191107758473184,Drift detected
+experiment_a,High prevalence,page_rank,5.207513973019262,0.022489469963625632,0.056961012917041476,No significant drift
+experiment_a,High prevalence,google_index,5.759809329166618,0.016396851108625994,0.05990547761851117,No significant drift
+experiment_a,High prevalence,links_pointing_to_page,1.084936809398756,0.5813115677383076,0.02599948249423577,No significant drift
+experiment_a,High prevalence,statistical_report,4.871919414805141,0.027297122659645956,0.05509504342359156,No significant drift
+experiment_b,Control,having_ip_address,1.3176640561560582,0.25101171021549784,0.02863481695160516,No significant drift
+experiment_b,Control,url_length,1.1529561998037785,0.5618737491858123,0.026785420341620056,No significant drift
+experiment_b,Control,shortining_service,0.9147536317237726,0.3388562784443501,0.023858554771732328,No significant drift
+experiment_b,Control,having_at_symbol,0.09676292906041972,0.7557493814688016,0.007759729186683364,No significant drift
+experiment_b,Control,double_slash_redirecting,0.6389267576163189,0.42409970115180873,0.01993965316333262,No significant drift
+experiment_b,Control,prefix_suffix,1.2862841393362796,0.2567338673636671,0.028291796064235847,No significant drift
+experiment_b,Control,having_sub_domain,1.4413026707418264,0.4864353202257249,0.02994812638987183,No significant drift
+experiment_b,Control,sslfinal_state,0.5918079069440787,0.7438588696509871,0.019190330012504943,No significant drift
+experiment_b,Control,domain_registration_length,0.022707406053940497,0.88022044534594,0.003759030284956974,No significant drift
+experiment_b,Control,favicon,0.7847252289616665,0.37569988139376764,0.02209789315168788,No significant drift
+experiment_b,Control,port,0.02006034179712733,0.8873686861065371,0.0035331430851920156,No significant drift
+experiment_b,Control,https_token,0.697950822966387,0.40347310523973945,0.020840324330773145,No significant drift
+experiment_b,Control,request_url,0.05772893795917,0.810122135989966,0.005993615040731606,No significant drift
+experiment_b,Control,url_of_anchor,1.4553934165166829,0.48302024636973195,0.030094162703451832,No significant drift
+experiment_b,Control,links_in_tags,1.1245271879539331,0.5699175407457217,0.02645312850002177,No significant drift
+experiment_b,Control,sfh,1.287703020911736,0.5252654577052587,0.028307395900553107,No significant drift
+experiment_b,Control,submitting_to_email,0.12645058419847868,0.7221409606813918,0.008870589491859709,No significant drift
+experiment_b,Control,abnormal_url,0.013413791154339695,0.907796846064752,0.002889134975213675,No significant drift
+experiment_b,Control,redirect,0.007418575429620504,0.9313621595278686,0.0021485839144304818,No significant drift
+experiment_b,Control,on_mouseover,0.06941958148330489,0.7921837503053413,0.006572537265042809,No significant drift
+experiment_b,Control,rightclick,3.2610569140409873,0.07094338694401806,0.04504755776411061,No significant drift
+experiment_b,Control,popupwindow,0.10485034067365251,0.7460848958131527,0.00807750033241686,No significant drift
+experiment_b,Control,iframe,1.2703218673629404,0.2597063064913289,0.028115703108250307,No significant drift
+experiment_b,Control,age_of_domain,0.013343651114456411,0.9080371517234213,0.0028815715042012705,No significant drift
+experiment_b,Control,dnsrecord,1.278442548171261,0.25818881804278804,0.02820542640190964,No significant drift
+experiment_b,Control,web_traffic,3.66142554524859,0.1602992701144579,0.04773282796716265,No significant drift
+experiment_b,Control,page_rank,0.4511564158653062,0.5017863019103046,0.016755432036101962,No significant drift
+experiment_b,Control,google_index,0.7472641026034956,0.38734381687005437,0.02156398999131822,No significant drift
+experiment_b,Control,links_pointing_to_page,0.4822141990823208,0.7857574676174979,0.017322559381440582,No significant drift
+experiment_b,Control,statistical_report,0.26435081637548496,0.60714671839557,0.012825738754388435,No significant drift
+experiment_b,Low prevalence,having_ip_address,7.386304625489615,0.0065722379919622475,0.06779624946025534,No significant drift
+experiment_b,Low prevalence,url_length,1.8831407016214081,,,Not assessed
+experiment_b,Low prevalence,shortining_service,0.007475013406381097,0.931102215075995,0.0021567412738788248,No significant drift
+experiment_b,Low prevalence,having_at_symbol,0.8718127468107761,0.35045395211331265,0.02329183306972292,No significant drift
+experiment_b,Low prevalence,double_slash_redirecting,0.12900765422786656,0.7194631637746891,0.008959830644035563,No significant drift
+experiment_b,Low prevalence,prefix_suffix,2.785830406150388,0.09510138627193968,0.041636038239041544,No significant drift
+experiment_b,Low prevalence,having_sub_domain,15.586200115866163,0.00041257190264671587,0.0984832077071522,Drift detected
+experiment_b,Low prevalence,sslfinal_state,60.39464905924336,7.681898923760865e-14,0.19386137673848736,Drift detected
+experiment_b,Low prevalence,domain_registration_length,1.6269259837005041,0.2021287559361625,0.031818225783898785,No significant drift
+experiment_b,Low prevalence,favicon,0.47630895542642754,0.49009898218635006,0.017216165747725585,No significant drift
+experiment_b,Low prevalence,port,0.06308250562909454,0.8016886234961603,0.0062653672002334695,No significant drift
+experiment_b,Low prevalence,https_token,0.2976238801180563,0.5853758832173872,0.013608991685993178,No significant drift
+experiment_b,Low prevalence,request_url,3.9037665192832947,0.04817798169820337,0.04928718098941973,No significant drift
+experiment_b,Low prevalence,url_of_anchor,48.21810417544197,3.385101649181005e-11,0.17321963816589495,Drift detected
+experiment_b,Low prevalence,links_in_tags,3.647459664590408,0.16142254767818054,0.047641706643882516,No significant drift
+experiment_b,Low prevalence,sfh,5.5784931867941765,0.06146750649950223,0.05891834174218709,No significant drift
+experiment_b,Low prevalence,submitting_to_email,0.06701118788039138,0.795739255329055,0.006457519404846165,No significant drift
+experiment_b,Low prevalence,abnormal_url,1.482163626347846,0.22343630949280036,0.030369674496574812,No significant drift
+experiment_b,Low prevalence,redirect,0.6240677084824329,0.429539704331416,0.019706428286092783,No significant drift
+experiment_b,Low prevalence,on_mouseover,1.2008443843845102,0.273152978363429,0.027336029052720787,No significant drift
+experiment_b,Low prevalence,rightclick,2.619142318908946,0.10558149506579867,0.040371195524411756,No significant drift
+experiment_b,Low prevalence,popupwindow,0.01767598532932203,0.8942320823572805,0.00331652960083743,No significant drift
+experiment_b,Low prevalence,iframe,0.7484530471901839,0.3869664475646084,0.02158113801107942,No significant drift
+experiment_b,Low prevalence,age_of_domain,0.013343651114456411,0.9080371517234213,0.0028815715042012705,No significant drift
+experiment_b,Low prevalence,dnsrecord,0.44349254786666836,0.5054415504175986,0.016612508835925088,No significant drift
+experiment_b,Low prevalence,web_traffic,8.155585616814298,0.016944824883073042,0.07123929898926454,No significant drift
+experiment_b,Low prevalence,page_rank,1.9003642051705607,0.16803755855754826,0.03438828222926926,No significant drift
+experiment_b,Low prevalence,google_index,0.621428777239324,0.4305168384975958,0.019664718868162356,No significant drift
+experiment_b,Low prevalence,links_pointing_to_page,2.7969367261534854,0.24697495035182015,0.0417189512534298,No significant drift
+experiment_b,Low prevalence,statistical_report,0.460960245810665,0.49717554268336683,0.01693650512520353,No significant drift
+experiment_b,High prevalence,having_ip_address,1.9091030879125637,0.1670629231408144,0.03446725932095629,No significant drift
+experiment_b,High prevalence,url_length,0.35491251718791605,0.837397627484307,0.014861160338732417,No significant drift
+experiment_b,High prevalence,shortining_service,0.5335148857812183,0.4651328655657213,0.018220711523604008,No significant drift
+experiment_b,High prevalence,having_at_symbol,0.08969922894736482,0.7645598724499165,0.007471132119753885,No significant drift
+experiment_b,High prevalence,double_slash_redirecting,0.06347471407279133,0.8010859830045819,0.006284814130713612,No significant drift
+experiment_b,High prevalence,prefix_suffix,24.80881061916618,6.330743848013837e-07,0.12424960980925132,Drift detected
+experiment_b,High prevalence,having_sub_domain,13.740955123547808,0.0010379812460676071,0.09246992859064002,Drift detected
+experiment_b,High prevalence,sslfinal_state,44.93803317860503,1.7451392303504697e-10,0.16722418649592913,Drift detected
+experiment_b,High prevalence,domain_registration_length,2.269398168076554,0.13195113440553358,0.03757918971633767,No significant drift
+experiment_b,High prevalence,favicon,0.7847252289616665,0.37569988139376764,0.02209789315168788,No significant drift
+experiment_b,High prevalence,port,0.0010587010844990456,0.9740432619377131,0.0008116685912308632,No significant drift
+experiment_b,High prevalence,https_token,0.5588349460203044,0.4547300417162181,0.018648067811915525,No significant drift
+experiment_b,High prevalence,request_url,12.542847480292137,0.00039772575784811757,0.08834665936928568,Drift detected
+experiment_b,High prevalence,url_of_anchor,53.409154262636825,2.5255124297439487e-12,0.1823055591656456,Drift detected
+experiment_b,High prevalence,links_in_tags,4.803834844037684,0.09054417534434152,0.05467466057550312,No significant drift
+experiment_b,High prevalence,sfh,6.193343439145513,0.0451993885643536,0.06208041956653189,No significant drift
+experiment_b,High prevalence,submitting_to_email,0.026370506964412038,0.8709987576165691,0.004050897936397426,No significant drift
+experiment_b,High prevalence,abnormal_url,0.8185823823151837,0.36559497017592135,0.02256956862017524,No significant drift
+experiment_b,High prevalence,redirect,0.09056865419909071,0.7634554705647403,0.007507252423757171,No significant drift
+experiment_b,High prevalence,on_mouseover,0.021560930515436994,0.8832611472447996,0.0036629063201630754,No significant drift
+experiment_b,High prevalence,rightclick,0.5130121352540753,0.4738378249748878,0.01786717457662609,No significant drift
+experiment_b,High prevalence,popupwindow,0.6485171780129679,0.4206433264503069,0.020088744894729754,No significant drift
+experiment_b,High prevalence,iframe,0.5407345874727767,0.4621284489599792,0.01834358161875953,No significant drift
+experiment_b,High prevalence,age_of_domain,0.6164376773369575,0.432374155978407,0.019585589570288137,No significant drift
+experiment_b,High prevalence,dnsrecord,0.9396789546025527,0.3323604199925057,0.02418142064261948,No significant drift
+experiment_b,High prevalence,web_traffic,7.507999913701963,0.02342386377466333,0.06835246656077676,No significant drift
+experiment_b,High prevalence,page_rank,4.738024036703909,0.02950293864198287,0.05429885746524559,No significant drift
+experiment_b,High prevalence,google_index,3.2787610019297717,0.07018189245113322,0.045169672532525226,No significant drift
+experiment_b,High prevalence,links_pointing_to_page,7.193276144555761,0.02741573741442701,0.06690451519461232,No significant drift
+experiment_b,High prevalence,statistical_report,0.057212525632710565,0.810957171281055,0.005966746975239359,No significant drift
