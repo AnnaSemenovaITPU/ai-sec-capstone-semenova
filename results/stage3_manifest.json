@@ -1,0 +1,7 @@
+{
+    "source_notebook": "03_adversarial_robustness.ipynb",
+    "dataset_id": 327,
+    "random_seed": 42,
+    "metrics_file": "robustness_metrics.csv",
+    "sha256": "58bfb1494019e498c62318fd19160772706e9bb4005c2ef353ba4e9f098cd6a1"
+}
