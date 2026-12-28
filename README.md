@@ -77,24 +77,45 @@ To test sensitivity under perturbation, FGSM and PGD attacks were run at three b
 
 ### 4.3 Comparative Model Results
 
-The baseline MLP and two robustness defences are compared under the common evaluation protocol from Notebook 4 (attack budget of 0.10 in standardised feature space). DP-SGD results from Notebook 5 are included for completeness:
+All models were evaluated under clean conditions
+and using FGSM and PGD at a perturbation budget
+of 0.10 in standardised feature space.
 
 | Experiment | Model | Clean F1 | FGSM F1 | PGD F1 | Actual privacy ε |
 |---|---|---:|---:|---:|---:|
 | A | Baseline MLP | 96.86% | 78.02% | 76.83% | None |
 | A | Interval-based training | 92.63% | 89.61% | 89.55% | None |
 | A | Adversarial training | 96.27% | 90.19% | 89.54% | None |
-| A | DP-SGD | 90.56% | Not evaluated | Not evaluated | 1.9919 |
-| A | DP-SGD | 91.08% | Not evaluated | Not evaluated | 7.9984 |
+| A | DP-SGD | 90.56% | 87.43% | 87.39% | 1.9919 |
+| A | DP-SGD | 91.08% | 87.28% | 87.28% | 7.9984 |
 | B | Baseline MLP | 95.19% | 75.76% | 75.09% | None |
 | B | Interval-based training | 91.73% | 88.82% | 88.72% | None |
 | B | Adversarial training | 94.31% | 87.43% | 86.11% | None |
-| B | DP-SGD | 90.47% | Not evaluated | Not evaluated | 1.9919 |
-| B | DP-SGD | 90.66% | Not evaluated | Not evaluated | 7.9984 |
+| B | DP-SGD | 90.47% | 86.58% | 86.58% | 1.9919 |
+| B | DP-SGD | 90.66% | 87.04% | 87.04% | 7.9984 |
 
-The DP-SGD models use unscaled features and different training settings, so their clean F1-scores are not directly comparable with the original baseline. Their adversarial robustness was not evaluated; the corresponding cells are therefore marked as Not evaluated. Notebook 4 re-evaluates the baseline under its common protocol rather than reusing the attacked scores from Notebook 3. All numerical values come from recorded notebook outputs and exported metric files.
+The baseline and defensive training results come from
+Notebook 4. The DP-SGD robustness results come from
+the additional evaluation in Notebook 5.
+
+The training-only standardisation was reconstructed
+for DP-SGD evaluation. An input adapter preserved
+the original model weights and clean predictions.
+
+Both defensive training methods improved empirical
+robustness. The DP-SGD models also showed smaller
+F1-score decreases than the original MLP baselines,
+although their clean performance was lower.
+
+Differences in preprocessing and training settings
+prevent attributing this improvement exclusively
+to differential privacy.
 
 ![Defence comparison](results/figures/f1_comparison.png)
+
+**Experimental evidence:**
+- [Defence results](results/metrics/defence_summary.csv)
+- [DP-SGD robustness results](results/metrics/dp_robustness_metrics.csv)
 
 ## 5. Differential Privacy Results
 
